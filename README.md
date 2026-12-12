@@ -1,6 +1,6 @@
 # Ahmed Safa
 
-Data engineering student at Alexandria University, currently interning in data engineering. I build pipelines end to end: pull from an API, land it raw, clean and validate it layer by layer, model it for analysis, then serve it to a dashboard. Most of the work happens in Python, SQL and PySpark.
+Data science student at Alexandria University, currently interning in data engineering. I build pipelines end to end: pull from an API, land it raw, clean and validate it layer by layer, model it for analysis, then serve it to a dashboard. Most of the work happens in Python, SQL and PySpark.
 
 *What I work with:* Python, SQL, PySpark, Airflow, Databricks and Delta Lake, SQL Server, PostgreSQL, Docker, Power BI
 
